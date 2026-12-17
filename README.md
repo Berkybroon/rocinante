@@ -1,4 +1,4 @@
-# project-rocinante
+# Rocinante
 
 This is a small Go program that walks a folder tree and writes a simple HTML report you can open in a browser. It shows the folders and files in a tree view, with folders that can be expanded and collapsed.
 
